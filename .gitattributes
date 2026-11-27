@@ -1,0 +1,7 @@
+# Store text files with LF line endings in the repository, whatever the OS or git settings.
+* text=auto eol=lf
+
+# Binary files (never converted)
+*.png binary
+*.joblib binary
+*.npz binary
