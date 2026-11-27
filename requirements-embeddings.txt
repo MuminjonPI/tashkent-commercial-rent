@@ -1,0 +1,9 @@
+# OPTIONAL extras, only for 04_model.ipynb Step 9d (RUN_EMBEDDINGS = True).
+# Not needed for the final model. Large download: torch (CPU) + a ~470 MB embedding model on first run.
+#
+# install (CPU-only torch, smaller):
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements-embeddings.txt
+-r requirements.txt
+torch==2.15.0
+sentence-transformers==6.3.0

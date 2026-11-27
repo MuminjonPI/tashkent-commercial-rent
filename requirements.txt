@@ -1,0 +1,20 @@
+# Python 3.14 (tested with 3.14.3)
+# install: pip install -r requirements.txt
+
+# scraper (olx_rent_usd.py)
+requests==2.34.2
+beautifulsoup4==4.15.0
+
+# data + models (notebooks)
+pandas==3.1.1
+numpy==2.5.5
+matplotlib==3.11.2
+statsmodels==0.15.0
+scikit-learn==1.9.1
+joblib==1.6.0
+
+# running the notebooks
+jupyter==1.1.1
+
+# Optional extras (04_model Step 9d, sentence embeddings, off by default) are NOT listed here:
+# see requirements-embeddings.txt

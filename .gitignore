@@ -1,0 +1,24 @@
+# --- Python environment (rebuild: python -m venv .venv && pip install -r requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# --- Jupyter
+.ipynb_checkpoints/
+
+# --- Scraped OLX data is NOT published (sellers' content, OLX terms of use)
+# all scraped data, raw and cleaned
+data/*.csv
+# the one aggregated table that IS published
+!data/district_summary.csv
+# title embeddings (contain title text information, recomputed by 04_model)
+*.npz
+# old scrapes, test runs, old notebooks with outputs
+archive/
+# contains a vocabulary built from ad titles; rebuilt by 04_model
+final_model.joblib
+
+# --- Editor / OS
+.vscode/
+Thumbs.db
+desktop.ini
