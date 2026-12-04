@@ -112,6 +112,8 @@ usd_per_m2 = 10 ** model.predict(new_ads)
 |---|---|---|---|---|---|---|---|---|---|---|
 | 5.0 | 6.4 | 9.5 | 10.0 | 12.9 | 14.2 | 15.0 | 16.7 | 17.3 | 20.0 | 20.1 |
 
+In the CSV, `usd_per_m2_p25` and `usd_per_m2_p75` are the 25th and 75th percentiles: the middle half of a district's properties fall between them.
+
 About a **4× gap** between the outskirts and the centre — but boxes overlap a lot: most variation is *within* districts.
 
 **OLS effects** (holding everything else equal; compared with a generic space in Yunusobod; R² = 0.48 in-sample)
